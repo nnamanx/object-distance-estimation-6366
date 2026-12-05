@@ -107,6 +107,6 @@ Stereo / RGB Input ──┬──► [OpenCV StereoSGBM + WLS] ───► Met
 - [x] Define project architecture, literature review, and team workload division
 - [x] Curate outdoor (KITTI 2015) and indoor (Nikon D3X / Lab) test pairs and verify intrinsics
 - [x] Implement initial classical stereo disparity pipeline (`StereoSGBM` + WLS filtering)
-- [ ] Integrate pretrained `MiDaS` (`DPT_Large` & `MiDaS_small`) depth inference
-- [ ] Integrate `YOLO11x` object detection and per-box distance aggregation
+- [x] Integrate pretrained `MiDaS` (`DPT_Large` & `MiDaS_small`) depth inference
+- [x] Integrate `YOLO11x` object detection and per-box distance aggregation
 - [ ] Run full quantitative error/latency evaluation and compile final presentation
